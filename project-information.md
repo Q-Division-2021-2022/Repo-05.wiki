@@ -2,3 +2,4 @@
 
 |PROJECT/IDEA|COMPONENTS|DESCRIPTION|LINK|TEAM MEMBER NAME|
 |------------|----------|-----------|----|----------------|
+|DIY football shooter|2 dc motors , trolley for movement of the launching machine, 2 tires , steel bars , metal plates & sheets |this machine is a dual motorized ball launching machine it is uses 2 electric dc motors to launch a ball at the required. it can adjust the height also according to the requirement electrically & the machine also can rotate itself 360 degrees. It spins the 2 tires attached to the electric DC motors so that when the ball to be launched is put in , the tires push it out a with a solid force hence helping the ball that is launched to achieve very high speeds efficiently. All of the mechanism is operated electrically with a push of a button.|https://youtu.be/hMDNG7vYCAY|Jaden.V.E| 
