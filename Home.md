@@ -8,4 +8,6 @@ Welcome to the Repo-05 wiki!
 3. [Problem Defination](https://github.com/Q-Division-2021-2022/Repo-05/wiki/3.PROBLEM-DEFINITION)
 ***
 
+4. [Functions](https://github.com/Q-Division-2021-2022/Repo-05/wiki/4.FUNCTIONS)
+***
 
