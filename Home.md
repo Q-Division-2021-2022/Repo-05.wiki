@@ -11,6 +11,6 @@
 4. [Functions](https://github.com/Q-Division-2021-2022/Repo-05/wiki/4.FUNCTIONS)
 ***
 
-5. [Product Architecture](https://github.com/Q-Division-2021-2022/Repo-05/wiki/5.CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE.)
+5. [Concept Evaluation and Product Architecture](https://github.com/Q-Division-2021-2022/Repo-05/wiki/5.CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE.)
 ***
 
