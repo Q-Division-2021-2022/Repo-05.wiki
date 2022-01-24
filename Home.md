@@ -8,7 +8,7 @@
 3. [Problem Defination](https://github.com/Q-Division-2021-2022/Repo-05/wiki/3.PROBLEM-DEFINITION)
 ***
 
-4. [Functions](https://github.com/Q-Division-2021-2022/Repo-05/wiki/4.FUNCTIONS)
+4. [Concept Generation](https://github.com/Q-Division-2021-2022/Repo-05/wiki/4.FUNCTIONS)
 ***
 
 5. [Concept Evaluation and Product Architecture](https://github.com/Q-Division-2021-2022/Repo-05/wiki/5.CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE.)
